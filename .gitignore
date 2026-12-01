@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor backups and swap files
+*~
+*.swp
+*.swo
+*.swn
+
+# Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
